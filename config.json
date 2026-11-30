@@ -25,65 +25,70 @@
       "titre": "Rangée 1",
       "etiquettes": [
         {
-          "repere": "Q1",
-          "texte": "Différentiel 30 mA",
+          "repere": "I1",
+          "texte": "Différentiel 63 mA",
           "image": "differentiel",
-          "modules": 2
+          "modules": 3,
+          "description": ""
+        },
+        {
+          "repere": "Q1",
+          "texte": "Sèche serviettes",
+          "image": "seche-serviettes",
+          "description": "sèches serviette SDB et SDE"
         },
         {
           "repere": "Q2",
-          "texte": "Éclairage",
-          "image": "lampe"
+          "texte": "Prises garage",
+          "image": "prise",
+          "description": ""
         },
         {
           "repere": "Q3",
-          "texte": "Prises salon",
-          "image": "prise"
+          "texte": "Indicateur de conso",
+          "image": "indicateur-conso",
+          "description": ""
         },
         {
           "repere": "Q4",
-          "texte": "Prises chambres",
-          "image": "prise"
+          "texte": "Prises baie de brassage",
+          "image": "prise",
+          "description": ""
+        },
+        {
+          "repere": "",
+          "texte": "",
+          "image": ""
         },
         {
           "repere": "Q5",
-          "texte": "Prises cuisine",
-          "image": "prise"
+          "texte": "PAC",
+          "image": "pompe-a-chaleur",
+          "description": "",
+          "groupe" : "PACsol"
         },
         {
           "repere": "Q6",
-          "texte": "Four",
-          "image": "four"
+          "texte": "PAC",
+          "image": "pompe-a-chaleur",
+          "description": "",
+          "groupe" : "PACsol"
         },
         {
           "repere": "Q7",
-          "texte": "Plaque",
-          "image": "plaque"
+          "texte": "PAC Gainable",
+          "image": "gainable",
+          "description": ""
         },
         {
-          "repere": "Q8",
-          "texte": "Lave-linge",
-          "image": "lave-linge"
+          "repere": "",
+          "texte": "",
+          "image": ""
         },
         {
-          "repere": "Q9",
-          "texte": "Lave-vaisselle",
-          "image": "lave-vaisselle"
-        },
-        {
-          "repere": "Q10",
-          "texte": "Sèche-linge",
-          "image": "seche-linge"
-        },
-        {
-          "repere": "Q11",
-          "texte": "Chauffe-eau",
-          "image": "chauffe-eau"
-        },
-        {
-          "repere": "Q12",
-          "texte": "Cabanon",
-          "image": "cabanon"
+          "repere": "",
+          "texte": "",
+          "image": ""
         }
       ]
     },
@@ -91,54 +96,227 @@
       "titre": "Rangée 2",
       "etiquettes": [
         {
-          "repere": "Q13",
-          "texte": "Différentiel 30 mA",
+          "repere": "I2",
+          "texte": "Différentiel 40 mA",
           "image": "differentiel",
-          "modules": 3
+          "modules": 2,
+          "description": ""
+        },
+        {
+          "repere": "Q8",
+          "texte": "Plaque cuisson",
+          "image": "plaque",
+          "description": ""
+        },
+        {
+          "repere": "Q9",
+          "texte": "Lave linge",
+          "image": "lave-linge",
+          "description": ""
+        },
+        {
+          "repere": "",
+          "texte": "",
+          "image": ""
+        },
+        {
+          "repere": "",
+          "texte": "",
+          "image": ""
+        },
+        {
+          "repere": "",
+          "texte": "",
+          "image": ""
+        },
+        {
+          "repere": "Q10",
+          "texte": "Cabanon",
+          "image": "cabanon",
+          "description": "tableau divisionnaire du cabanon"
+        },
+        {
+          "repere": "",
+          "texte": "",
+          "image": ""
+        },
+        {
+          "repere": "",
+          "texte": "",
+          "image": ""
+        },
+        {
+          "repere": "",
+          "texte": "",
+          "image": ""
+        },
+        {
+          "repere": "",
+          "texte": "",
+          "image": ""
+        },
+        {
+          "repere": "",
+          "texte": "",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "titre": "Rangée 3",
+      "etiquettes": [
+        {
+          "repere": "I3",
+          "texte": "Différentiel 40 mA",
+          "image": "differentiel",
+          "modules": 2,
+          "description": ""
+        },
+        {
+          "repere": "Q11",
+          "texte": "VMC",
+          "image": "vmc",
+          "description": ""
+        },
+        {
+          "repere": "Q12",
+          "texte": "Volets roulants",
+          "image": "volet",
+          "description": ""
+        },
+        {
+          "repere": "Q13",
+          "texte": "Eclairage nuit",
+          "image": "lampe",
+          "description": ""
         },
         {
           "repere": "Q14",
-          "texte": "Chauffage",
-          "image": "chauffage"
+          "texte": "Eclairage nuit",
+          "image": "lampe",
+          "description": "",
+          "groupe" : "telerupteur_nuit"
+        },
+        {
+          "repere": "K2",
+          "texte": "Télérupteur nuit",
+          "image": "telerupteur",
+          "description": "",
+          "groupe" : "telerupteur_nuit"
         },
         {
           "repere": "Q15",
-          "texte": "Sèche-serviettes",
-          "image": "seche-serviettes"
+          "texte": "Eclairage jour",
+          "image": "lampe",
+          "description": "",
+          "groupe" : "telerupteur_jour"
+        },
+        {
+          "repere": "K3",
+          "texte": "Télérupteur jour",
+          "image": "telerupteur",
+          "description": "",
+          "groupe" : "telerupteur_jour"
         },
         {
           "repere": "Q16",
-          "texte": "VMC",
-          "image": "vmc"
+          "texte": "Eclairage jour, garage",
+          "image": "lampe",
+          "description": ""
         },
         {
           "repere": "Q17",
-          "texte": "Volets roulants",
-          "image": "volet"
+          "texte": "Portail",
+          "image": "portail",
+          "description": ""
+        },
+        {
+          "repere": "",
+          "texte": "",
+          "image": ""
+        },
+        {
+          "repere": "",
+          "texte": "",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "titre": "Rangée 4",
+      "etiquettes": [
+        {
+          "repere": "I4",
+          "texte": "Différentiel 40 mA",
+          "image": "differentiel",
+          "modules": 2,
+          "description": ""
         },
         {
           "repere": "Q18",
-          "texte": "Multimédia",
-          "image": "multimedia"
+          "texte": "garage cuisine cellier",
+          "image": "prise",
+          "description": "prises garage établi, ilot cuisine et congélateur"
         },
         {
           "repere": "Q19",
-          "texte": "Borne VE",
-          "image": "borne-ve"
+          "texte": "Ch.2 / ext / Hall/DGT",
+          "image": "prise",
+          "description": ""
         },
         {
           "repere": "Q20",
-          "texte": "Portail",
-          "image": "portail"
+          "texte": "Cuisine séjour",
+          "image": "prise",
+          "description": ""
         },
         {
-          "vide": true,
-          "modules": 2
+          "repere": "Q21",
+          "texte": "SDB / DGT / Bureau / Ch.2",
+          "image": "prise",
+          "description": ""
+        },
+        {
+          "repere": "Q22",
+          "texte": "Salon Cellier Ext.",
+          "image": "prise",
+          "description": ""
         },
         {
           "repere": "Q23",
-          "texte": "Général",
-          "image": "general"
+          "texte": "Four",
+          "image": "four",
+          "description": ""
+        },
+        {
+          "repere": "Q24",
+          "texte": "Lave vaisselle",
+          "image": "lave-vaisselle",
+          "description": ""
+        },
+        {
+          "repere": "Q25",
+          "texte": "Sèle linge",
+          "image": "seche-linge",
+          "description": ""
+        },
+        {
+          "repere": "Q26",
+          "texte": "CH1 / Ch.3 / Dgt",
+          "image": "prise",
+          "description": ""
+        },
+        {
+          "repere": "Q27",
+          "texte": "Ch.1 / Ext. Salon / Bureau",
+          "image": "prise",
+          "description": ""
+        },
+        {
+          "repere": "Q28",
+          "texte": "Ch.1 / SDE / Bureau",
+          "image": "four",
+          "description": ""
         }
       ]
     }
