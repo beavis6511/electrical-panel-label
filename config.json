@@ -81,14 +81,10 @@
           "description": ""
         },
         {
-          "repere": "",
-          "texte": "",
-          "image": ""
+          "vide": "true"
         },
         {
-          "repere": "",
-          "texte": "",
-          "image": ""
+          "vide": "true"
         }
       ]
     },
@@ -115,19 +111,13 @@
           "description": ""
         },
         {
-          "repere": "",
-          "texte": "",
-          "image": ""
+          "vide": "true"
         },
         {
-          "repere": "",
-          "texte": "",
-          "image": ""
+          "vide": "true"
         },
         {
-          "repere": "",
-          "texte": "",
-          "image": ""
+          "vide": "true"
         },
         {
           "repere": "Q10",
@@ -136,29 +126,19 @@
           "description": "tableau divisionnaire du cabanon"
         },
         {
-          "repere": "",
-          "texte": "",
-          "image": ""
+          "vide": "true"
         },
         {
-          "repere": "",
-          "texte": "",
-          "image": ""
+          "vide": "true"
         },
         {
-          "repere": "",
-          "texte": "",
-          "image": ""
+          "vide": "true"
         },
         {
-          "repere": "",
-          "texte": "",
-          "image": ""
+          "vide": "true"
         },
         {
-          "repere": "",
-          "texte": "",
-          "image": ""
+          "vide": "true"
         }
       ]
     },
