@@ -18,7 +18,9 @@
     "taille_texte_max_pt": 9,
     "taille_texte_min_pt": 4,
     "gras": true,
-    "taille_repere_pt": 6
+    "taille_repere_pt": 6,
+    "pointille_trait_pt": 1.5,
+    "pointille_espace_pt": 4.5
   },
   "rangees": [
     {
@@ -56,9 +58,7 @@
           "description": ""
         },
         {
-          "repere": "",
-          "texte": "",
-          "image": ""
+          "vide": "true"
         },
         {
           "repere": "Q5",
@@ -206,19 +206,15 @@
         },
         {
           "repere": "Q17",
-          "texte": "Portail",
+          "texte": "Portail / Prises pompe",
           "image": "portail",
           "description": ""
         },
         {
-          "repere": "",
-          "texte": "",
-          "image": ""
+          "vide": "true"
         },
         {
-          "repere": "",
-          "texte": "",
-          "image": ""
+          "vide": "true"
         }
       ]
     },
@@ -240,7 +236,7 @@
         },
         {
           "repere": "Q19",
-          "texte": "Ch.2 / ext / Hall/DGT",
+          "texte": "Ch.2 / ext / Hall / DGT",
           "image": "prise",
           "description": ""
         },
