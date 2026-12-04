@@ -10,7 +10,7 @@
     "afficher_titres": true
   },
   "etiquette": {
-    "largeur_module_mm": 17.5,
+    "largeur_module_mm": 18,
     "hauteur_mm": 25,
     "marge_interne_mm": 1,
     "bordure": true,
@@ -35,7 +35,7 @@
         },
         {
           "repere": "Q1",
-          "texte": "Sèche serviettes",
+          "texte": "Sèche serviettes x2",
           "image": "seche-serviettes",
           "description": "sèches serviette SDB et SDE"
         },
@@ -47,7 +47,7 @@
         },
         {
           "repere": "Q3",
-          "texte": "Indicateur de conso",
+          "texte": "Indicateur de conso / Photovoltaïque",
           "image": "indicateur-conso",
           "description": ""
         },
@@ -230,7 +230,7 @@
         },
         {
           "repere": "Q18",
-          "texte": "garage cuisine cellier",
+          "texte": "Garage / Cuisine / Cellier",
           "image": "prise",
           "description": "prises garage établi, ilot cuisine et congélateur"
         },
@@ -242,7 +242,7 @@
         },
         {
           "repere": "Q20",
-          "texte": "Cuisine séjour",
+          "texte": "Cuisine / séjour",
           "image": "prise",
           "description": ""
         },
@@ -254,7 +254,7 @@
         },
         {
           "repere": "Q22",
-          "texte": "Salon Cellier Ext.",
+          "texte": "Salon / Cellier / Ext.",
           "image": "prise",
           "description": ""
         },
@@ -272,7 +272,7 @@
         },
         {
           "repere": "Q25",
-          "texte": "Sèle linge",
+          "texte": "Sèche linge",
           "image": "seche-linge",
           "description": ""
         },
